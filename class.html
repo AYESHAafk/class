@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <script>
+            function validateform() {
+                var x = document.forms["form"]["fname"].value;
+                if (x == "") {
+                    alert("name must be fiiled");
+                    return false;
+                }
+                else document.write("name submited")
+            }
+        </script>
+    </head>
+    <body>
+        <form name="form" onsubmit="validateform()">
+            Name: <input type="text" name="fname">
+            <input type="submit" value="submit">
+        </form>
+    </body>
+</html>
